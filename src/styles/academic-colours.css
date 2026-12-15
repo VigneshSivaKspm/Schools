@@ -1,0 +1,26 @@
+:root {
+  /* LEO International School Colour System */
+  --color-academic-royal-blue: #2349A8;
+  --color-deep-academic-navy: #14234A;
+  --color-learning-blue: #3565D9;
+  --color-discovery-yellow: #FFC94A;
+  --color-deep-golden-yellow: #A86E08;
+  --color-sky-blue: #E8F2FF;
+  --color-warm-coral: #E87967;
+  --color-deep-coral: #AC493B;
+  --color-fresh-mint: #A9DFC8;
+  --color-learning-green: #28775C;
+  --color-soft-lavender: #EAE7FA;
+  --color-warm-cream: #FFF9EC;
+  --color-pure-white: #FFFFFF;
+  --color-academic-text: #202B40;
+  --color-muted-slate: #596579;
+  --color-light-border: #DCE3ED;
+
+  /* Academic Division Tokens */
+  --division-kindergarten: #E87967;
+  --division-primary: #FFC94A;
+  --division-middle: #28775C;
+  --division-secondary: #2349A8;
+  --division-senior-secondary: #14234A;
+}
